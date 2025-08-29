@@ -15,7 +15,7 @@ export class UsuariosService {
     return 'Bienvenido a usuarios service';
   }
 
-  // Crear usuario con rol automático y contraseña encriptada
+  // Crear usuario con rol automático y contraseña encriptadaa
   async create2(usuario: UsuarioRequest): Promise<UsuarioResponse> {
     const hashedPassword = await bcrypt.hash(usuario.password, 10);
 
